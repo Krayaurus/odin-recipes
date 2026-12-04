@@ -1,6 +1,10 @@
 * {
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    color:#303030
+    
+}
+
+body {
+    background-color: blanchedalmond;
 }
 
 a {
