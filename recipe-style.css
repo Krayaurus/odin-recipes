@@ -1,0 +1,9 @@
+body {
+    display: grid;
+    place-items: center;
+}
+.recipe-body {
+    display:inline-block;
+    padding: 20px;
+    
+}
